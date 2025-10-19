@@ -1,0 +1,540 @@
+/* Importar fuente retro para títulos: 'Press Start 2P' */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap');
+
+/*
+ * ESTILOS GLOBALES Y DE ESCRITORIO
+ */
+
+* {
+  box-sizing: border-box; 
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', sans-serif; /* Fuente base moderna y legible */
+}
+
+body {
+  line-height: 1.7; /* Aumenta el espaciado para mejor lectura */
+  background-color: #f0f8ff; /* Azul celeste muy suave */
+  color: #333;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 10px;
+}
+
+/* TAMAÑO DE FUENTE MÁS GRANDE */
+h1 {
+  font-size: 2.5em; /* Mucho más grande */
+  font-family: 'Press Start 2P', cursive; /* Estilo retro */
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: 2.5em; /* Más grande */
+  margin-bottom: 30px;
+  text-align: center;
+  font-family: 'Press Start 2P', cursive;
+  color: #2c2c54; /* Color principal */
+}
+
+h3 {
+  font-size: 1.8em; /* Más grande */
+  font-family: 'Press Start 2P', cursive;
+}
+
+p {
+  font-size: 1.1em; /* Párrafos más grandes */
+  margin-bottom: 18px;
+}
+
+.color-acento {
+  color: #e63946; /* Rojo de Nintendo */
+  text-shadow: 1px 1px 0 #fff;
+}
+
+/* * BOTONES (Más llamativos) 
+ */
+.btn-principal, .btn-secundario {
+  padding: 12px 30px;
+  border: 4px solid #fff; /* Borde más grueso */
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: transform 0.2s, box-shadow 0.2s; /* Efecto de vida */
+  display: inline-block; /* Ajuste para que solo ocupe el espacio necesario */
+  margin: 20px 10px 10px;
+  box-shadow: 4px 4px 0 #1e1e3f; /* Sombra de profundidad */
+}
+
+.btn-principal {
+  background-color: #f77f00; /* Naranja/Moneda */
+  color: white;
+}
+
+.btn-principal:hover {
+  background-color: #e67500;
+  transform: translateY(-2px); /* Pequeño salto */
+  box-shadow: 6px 6px 0 #1e1e3f;
+}
+
+.btn-secundario {
+  background-color: #457b9d; /* Azul-Verde */
+  color: white;
+  border-color: #a8dadc;
+  box-shadow: 3px 3px 0 #1d3557;
+}
+
+.btn-secundario:hover {
+  background-color: #3b6c8a;
+  transform: translateY(-2px);
+  box-shadow: 4px 4px 0 #1d3557;
+}
+
+/* * HEADER y NAVEGACIÓN
+ */
+header {
+  background-color: #1d3557; /* Azul profundo */
+  color: white;
+  padding: 10px 0;
+  border-bottom: 5px solid #e63946; /* Borde rojo */
+}
+
+.logo {
+  font-size: 2em; /* Logo más grande */
+  font-family: 'Press Start 2P', cursive;
+  color: #f1faee;
+}
+
+.main-nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  font-weight: 700;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.main-nav a:hover {
+  background-color: #e63946; /* Rojo de Nintendo */
+  color: #ffc300; /* Amarillo brillante */
+  border-radius: 5px;
+}
+
+/*
+ * SECCIÓN HERO (Fondo más impactante)
+ */
+#hero {
+  background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),url('img/fondoprincipal.jpg'); 
+  background-size: cover;
+  background-position: top center;
+  height: 70vh; /* Un poco más alto */
+  text-shadow: 3px 3px 6px rgba(0,0,0,0.9);
+}
+
+/*
+ * SECCIÓN QUIÉNES SOMOS (Contraste)
+ */
+#somos-oldgames {
+  padding: 60px 0;
+  background-color: white;
+  border-bottom: 2px dashed #a8dadc;
+}
+0
+.img-container {
+  background-image: url("kirbyfond.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 350px;
+  min-width: 350px;
+  border: 5px solid #f77f00; /* Borde de contraste */
+  border-radius: 15px;
+  box-shadow: 8px 8px 0px #457b9d; /* Sombra de color */
+}
+
+/*
+ * SECCIÓN PERSONAJES (Color de fondo temático)
+ */
+#nuestras-historias {
+  padding: 60px 0;
+  background-color: #a8dadc; /* Azul/Celeste vibrante */
+}
+
+.carta {
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 6px 6px 0px #1d3557; /* Sombra azul */
+  border: 3px solid white;
+  transition: transform 0.3s;
+}
+
+.carta:hover {
+    transform: translateY(-5px); /* Efecto flotante */
+}
+
+/* Fondos específicos para cartas */
+.kirby-bg { background-color: #f9dcdc; } /* Rosa claro */
+.link-bg { background-color: #d9f5d9; } /* Verde claro */
+.pikachu-bg { background-color: #fff9d7; } /* Amarillo claro */
+
+/*
+ * SECCIÓN CARACTERÍSTICAS (Lista destacada)
+ */
+#caracteristicas {
+  padding: 60px 0;
+  background-color: #f1faee; /* Blanco/Crema suave */
+}
+
+#caracteristicas li {
+  background-color: #ffffff;
+  padding: 18px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  font-weight: 700;
+  font-size: 1.1em;
+  color: #1d3557;
+  border-left: 6px solid #e63946;
+}
+.historia {
+  max-width: 800px;
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  animation: aparecer 2s ease-in-out;
+}
+
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.parrafo-animado {
+  animation: brillar 4s infinite alternate ease-in-out;
+}
+
+@keyframes brillar {
+  0% { color: #6a1b9a; }
+  50% { color: #ab47bc; }
+  100% { color: #8e24aa; }
+}
+/* ======== HERO ======== */
+#hero {
+  background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),url('fondoprincipal.jpg');
+  background-size: cover;
+  background-position: top center;
+  height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  text-shadow: 3px 3px 6px rgba(0,0,0,0.9);
+}
+
+/* ======== CARRUSEL ======== */
+.carousel-container {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 50px auto;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.carousel {
+  display: flex;
+  width: 450%;
+  transition: transform 0.5s ease-in-out;
+}
+
+.carousel img { width: 100%; height: auto; }
+
+.carousel-wrapper { animation: autoSlide 18s infinite; }
+
+.carousel-container:hover .carousel-wrapper { animation-play-state: paused; }
+
+@keyframes autoSlide {
+  0% { transform: translateX(0%); }
+  33% { transform: translateX(-100%); }
+  66% { transform: translateX(-200%); }
+  100% { transform: translateX(0%); }
+}
+
+/* ======== SECCIONES ======== */
+#somos-oldgames {
+  padding: 60px 0;
+  background-color: white;
+  border-bottom: 2px dashed #a8dadc;
+}
+
+.somos-flex {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.img-container {
+  background-image:url('kirbyfond.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 350px;
+  min-width: 350px;
+  border: 5px solid #f77f00;
+  border-radius: 15px;
+  box-shadow: 8px 8px 0px #457b9d;
+}
+
+/* ======== PERSONAJES ======== */
+#nuestras-historias {
+  padding: 60px 0;
+  background-color: #a8dadc;
+}
+
+.programas {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.carta {
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 6px 6px 0px #1d3557;
+  border: 3px solid white;
+  transition: transform 0.3s;
+  max-width: 300px;
+  text-align: center;
+}
+
+.carta:hover { transform: translateY(-5px); }
+
+.kirby-bg { background-color: #f9dcdc; }
+.link-bg { background-color: #d9f5d9; }
+.pikachu-bg { background-color: #fff9d7; }
+
+/* ======== LISTA ======== */
+#caracteristicas {
+  padding: 60px 0;
+  background-color: #f1faee;
+}
+
+#caracteristicas li {
+  background-color: #ffffff;
+  padding: 18px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  font-weight: 700;
+  font-size: 1.1em;
+  color: #1d3557;
+  border-left: 6px solid #e63946;
+  list-style: none;
+}
+
+/* ======== FINAL Y FOOTER ======== */
+#final {
+  background-color: #e63946;
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+#final h2 { color: white; font-size: 3em; }
+
+footer {
+  background-color: #1d3557;
+  color: #a8dadc;
+  padding: 25px 0;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ======== RESPONSIVO ======== */
+@media (max-width: 768px) {
+  h1 { font-size: 2em; }
+  h2 { font-size: 2em; }
+  .somos-flex { flex-direction: column; text-align: center; }
+  .img-container { width: 100%; height: 250px; }
+  .programas { justify-content: center; }
+  .carta { width: 90%; }
+  .menu-toggle { display: block; }
+  .main-nav { display: none; width: 100%; }
+  .main-nav.open { display: flex; flex-direction: column; }
+  .main-nav a { text-align: center; padding: 15px 0; border-top: 1px solid #457b9d; }
+}
+
+@media (max-width: 480px) {
+  h1 { font-size: 1.5em; }
+  h2 { font-size: 1.5em; }
+  .logo { font-size: 1.5em; }
+  .carta { width: 100%; }
+}
+/*
+ * SECCIÓN FINAL (Contraste alto)
+ */
+#final {
+  background-color: #e63946; /* Rojo llamativo */
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+#final h2 {
+    color: white;
+    font-size: 3em;
+}
+
+/*
+ * FOOTER
+ */
+footer {
+ background-color: #1d3557; /* Azul profundo */
+  color: white;
+  padding: 10px 20;
+  border-bottom: 5px solid #e63946;
+   position: relative;
+  z-index: 1000;
+}
+/* ======== HEADER Y LOGO ======== */
+header {
+  background-color: #1d3557;
+  color: white;
+  padding: 10px 20px;
+  position: relative;
+  z-index: 1000;
+  border-bottom: 5px solid #e63946;
+}
+
+.logo {
+  font-size: 2em;
+  font-family: 'Press Start 2P', cursive;
+  color: #f1faee;
+}
+
+/* ======== BOTÓN HAMBURGUESA ======== */
+.menu-toggle {
+  display: block; /* siempre visible */
+  background: none;
+  border: none;
+  cursor: pointer;
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  z-index: 1500;
+}
+
+.menu-toggle svg {
+  width: 35px;
+  height: 35px;
+  fill: white;
+  transition: transform 0.3s;
+}
+
+.menu-toggle:hover svg {
+  transform: scale(1.1);
+}
+
+/* ======== MENÚ PRINCIPAL ======== */
+.main-nav {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: flex-end;
+  transition: max-height 0.4s ease;
+}
+
+.main-nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  font-weight: 700;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.main-nav a:hover {
+  background-color: #e63946;
+  color: #ffc300;
+  border-radius: 5px;
+}
+
+/* ======== RESPONSIVO ======== */
+@media (max-width: 768px) {
+  .main-nav {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    background-color: #1d3557;
+    position: absolute;
+    top: 60px; /* debajo del header */
+    left: 0;
+    overflow: hidden;
+    max-height: 0; /* oculto inicialmente */
+  }
+
+  .main-nav a {
+    width: 100%;
+    padding: 15px 0;
+    border-top: 1px solid #457b9d;
+  }
+
+  .main-nav.open {
+    max-height: 500px; /* se expande */
+  }
+}
+/*
+ * MEDIA QUERY PARA TABLET (max-width: 768px)
+ */
+@media (max-width: 768px) {
+    /* ... otros estilos ... */
+    
+    .somos-flex { flex-direction: column; text-align: center; }
+    
+    .img-container { 
+      width: 100%; 
+      height: 250px;
+      
+      /* AÑADE ESTO para anular las dimensiones mínimas de escritorio */
+      min-width: unset; /* o 100% */
+      min-height: unset; /* o un valor más bajo si lo necesitas */
+    }
+/*
+ * MEDIA QUERY PARA TABLET (max-width: 768px)
+ */
+@media (max-width: 768px) {
+    /* TAMAÑO DE FUENTE RESPONSIVO */
+    h1 { font-size: 2em; }
+    h2 { font-size: 2em; }
+    h3 { font-size: 1.5em; }
+
+    .somos-flex { flex-direction: column; text-align: center; }
+    .img-container { width: 100%; min-width: auto; height: 250px; }
+    .programas { justify-content: space-around; }
+    .carta { width: 48%; margin-bottom: 20px; }
+
+    /* MENU RESPONSIVO */
+    header .container { flex-wrap: wrap; }
+    .menu-toggle { display: block; color: #ffc300; }
+    .main-nav { display: none; width: 100%; }
+    .main-nav.open { display: flex; flex-direction: column; }
+    .main-nav a { text-align: center; width: 100%; padding: 15px 0; border-top: 1px solid #457b9d; }
+}
+
+/*
+ * MEDIA QUERY PARA MÓVILES PEQUEÑOS (max-width: 480px)
+ */
+@media (max-width: 480px) {
+    h1 { font-size: 1.5em; }
+    h2 { font-size: 1.5em; }
+    
+    .logo { font-size: 1.5em; }
+    .carta { width: 100%; } /* Una columna total */
+}
